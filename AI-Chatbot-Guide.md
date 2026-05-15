@@ -59,7 +59,7 @@ uploaded data or your analysis results directly.
 
 Expanded study templates are not currently available through Cornelius. If 
 you need an expanded study template, refer to the 
-[Input File Specifications](input-file-url) page to build your file manually.
+[Input File Specifications](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Input-File-Specifications) page to build your file manually.
 
 ## Getting a Study Type Recommendation
 
