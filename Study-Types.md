@@ -4,7 +4,7 @@ Gage R&R Companion supports four study types, each designed for a different
 measurement system scenario. Choosing the right study type is critical to 
 getting meaningful results. If you are unsure which study type fits your 
 situation, the AI chatbot Cornelius can help you decide. See the 
-[AI Chatbot Guide](chatbot-guide-url) for more information.
+[AI Chatbot Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/AI-Chatbot-Guide) for more information.
 
 ## Crossed Gage R&R
 
