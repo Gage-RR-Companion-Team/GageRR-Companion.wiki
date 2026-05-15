@@ -87,7 +87,7 @@ The column must have no missing values.
 
 Note that the Expanded study is intended for users with a strong working 
 knowledge of measurement systems analysis. If you are unsure whether you 
-need an expanded study, see the [Study Types](study-types-url) page.
+need an expanded study, see the [Study Types](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Study-Types) page.
 
 ## Common Errors and How to Fix Them
 
@@ -104,5 +104,5 @@ need an expanded study, see the [Study Types](study-types-url) page.
 
 If you want a pre-formatted file to fill in rather than building one from 
 scratch, the AI chatbot Cornelius can generate a properly formatted template 
-for your study type. See the [AI Chatbot Guide](chatbot-guide-url) for 
+for your study type. See the [AI Chatbot Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/AI-Chatbot-Guide) for 
 more information.
