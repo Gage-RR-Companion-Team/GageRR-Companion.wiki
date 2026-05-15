@@ -129,7 +129,7 @@ Check that your `.streamlit/secrets.toml` file exists, is in the
 top-level folder of the project, and contains a valid 
 `HUGGINGFACE_API_TOKEN` value. Also confirm that you have accepted the 
 terms of use for the model on Hugging Face. See the 
-[AI Chatbot Guide](chatbot-guide-url) for more detail on token errors.
+[AI Chatbot Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/AI-Chatbot-Guide) for more detail on token errors.
 
 **Access denied or authentication error from Hugging Face**
 
