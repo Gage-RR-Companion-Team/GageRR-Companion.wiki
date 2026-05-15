@@ -20,13 +20,13 @@ Use the pages below to find what you need.
 
 ## Wiki Pages
 
-- [User Guide](user-guide-url) - How to use the software from start to finish
-- [Study Types](study-types-url) - Descriptions of each study type and when to use them
-- [Input File Specifications](input-file-url) - How to format your CSV or Excel file
-- [Interpreting Your Results](interpreting-results-url) - What the output metrics mean and how to evaluate them
-- [AI Chatbot Guide](chatbot-guide-url) - How to use the chatbot to get recommendations and templates
-- [Statistical Methodology](methodology-url) - The math and formulas behind each study type
-- [Installation and Setup](installation-url) - Detailed installation steps and troubleshooting
+- [User Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/User-Guide) - How to use the software from start to finish
+- [Study Types](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Study-Types) - Descriptions of each study type and when to use them
+- [Input File Specifications](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Input-File-Specifications) - How to format your CSV or Excel file
+- [Interpreting Your Results](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Interpreting-Your-Results) - What the output metrics mean and how to evaluate them
+- [AI Chatbot Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/AI-Chatbot-Guide) - How to use the chatbot to get recommendations and templates
+- [Statistical Methodology](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Statistical-Methodology) - The math and formulas behind each study type
+- [Installation and Setup](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Installation-and-Setup) - Detailed installation steps and troubleshooting
 
 ## Additional Resources
 
