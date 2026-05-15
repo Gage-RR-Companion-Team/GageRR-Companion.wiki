@@ -47,7 +47,7 @@ Navigate to the Gage R&R Analysis page using the sidebar or the
 3. Results will generate automatically once the file is uploaded
 
 If your file is not formatted correctly, an error message will appear 
-describing the problem. Check the [Input File Specifications](input-file-url) 
+describing the problem. Check the [Input File Specifications](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Input-File-Specifications) 
 page and verify your file before re-uploading. The maximum supported file 
 size is 200MB.
 
@@ -65,7 +65,7 @@ The first section shows the top-level metrics for your measurement system.
 - **%Part-to-Part** - The percentage of variation from actual differences between parts
 
 For guidance on what these values mean and whether your measurement system 
-is acceptable, see [Interpreting Your Results](interpreting-results-url).
+is acceptable, see [Interpreting Your Results](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/Interpreting-Your-Results).
 
 ### Interpretation
 
@@ -115,5 +115,5 @@ for your situation and generate a properly formatted data collection template
 for you to fill out.
 
 Note that Cornelius currently requires an access token to use. See the 
-[AI Chatbot Guide](chatbot-guide-url) for full details on how to interact 
+[AI Chatbot Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/AI-Chatbot-Guide) for full details on how to interact 
 with Cornelius and what he can help with.
