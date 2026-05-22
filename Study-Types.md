@@ -74,4 +74,4 @@ variation
 If you are unsure which study type fits your situation, describe your 
 measurement setup to Cornelius, the built-in AI chatbot, and he will 
 recommend the most appropriate study type for you. See the 
-[AI Chatbot Guide](chatbot-guide-url) to get started.
+[AI Chatbot Guide](https://github.com/Gage-RR-Companion-Team/GageRR-Companion/wiki/AI-Chatbot-Guide) to get started.
